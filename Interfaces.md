@@ -19,6 +19,7 @@ Second, the "Choice" frame, which makes the customers choose between Flowers or 
 
 
 Third, the "Modify" frame, which allows the shop owner to modify by adding, deleting, and Updating the lists as he likes.
+The price field can only enter decimal numbers and cannot enter anything else, and a sound will appear when pressing any button than numbers and also during deletion.
 
 ![pic4](https://user-images.githubusercontent.com/71232960/99004769-af160780-2550-11eb-867b-6cf5b699c399.png)
 
