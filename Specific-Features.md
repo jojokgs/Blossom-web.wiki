@@ -16,7 +16,7 @@ ID text can add just digital numbers.
 
 Price text can add integer and decimal numbers.
  
-if the owner skips some text while they are empty, and clicks the add, delete, or update button this message will appear :
+if the owner skips some text while they are empty, and clicks the add, or update button this message will appear :
 
 ![image](https://user-images.githubusercontent.com/71232960/101549234-53f3fb00-39be-11eb-8b4f-0721596990d5.png)
  
